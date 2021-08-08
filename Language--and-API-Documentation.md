@@ -1,0 +1,1 @@
+Welcome to the parenthis-lang wiki! More pages are planned.
